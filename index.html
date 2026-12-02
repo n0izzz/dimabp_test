@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Тихий час — фокус без шума</title>
+  <meta name="description" content="Тихий час — простое приложение для глубокой работы: таймер, тишина и ничего лишнего.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav__inner">
+      <a class="logo" href="#top" aria-label="Тихий час">
+        <span class="logo__dot" aria-hidden="true"></span>Тихий час
+      </a>
+      <nav class="nav__links" aria-label="Основная навигация">
+        <a href="#features">Возможности</a>
+        <a href="#how">Как это работает</a>
+        <a href="#pricing">Цены</a>
+      </nav>
+      <a class="btn btn--small" href="#signup">Попробовать</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero__inner">
+        <div class="hero__text">
+          <p class="eyebrow">Для тех, кто устал от уведомлений</p>
+          <h1>Один час.<br><em>Одна задача.</em><br>Никакого шума.</h1>
+          <p class="lead">Тихий час выключает всё лишнее и оставляет вам таймер, мягкий фоновый звук и задачу, ради которой вы сели работать.</p>
+          <div class="hero__cta">
+            <a class="btn" href="#signup">Начать бесплатно</a>
+            <a class="btn btn--ghost" href="#how">Как это работает</a>
+          </div>
+        </div>
+
+        <div class="timer" aria-hidden="true">
+          <svg viewBox="0 0 200 200" class="timer__ring">
+            <circle cx="100" cy="100" r="88" class="timer__track"/>
+            <circle cx="100" cy="100" r="88" class="timer__progress"/>
+          </svg>
+          <div class="timer__label">
+            <span class="timer__time" id="timer">42:17</span>
+            <span class="timer__task">Дописать отчёт</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <div class="wrap">
+        <h2>Меньше функций — больше работы</h2>
+        <div class="grid">
+          <article class="card">
+            <div class="card__icon">◐</div>
+            <h3>Режим тишины</h3>
+            <p>На время сессии приглушает уведомления на всех устройствах и возвращает их, когда вы закончите.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">≋</div>
+            <h3>Фоновый звук</h3>
+            <p>Дождь, кафе или ровный шум — двенадцать звуков, которые не отвлекают, а помогают держать темп.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">✓</div>
+            <h3>Честная статистика</h3>
+            <p>Сколько часов вы действительно сосредоточены — без геймификации, значков и стриков.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="how" id="how">
+      <div class="wrap">
+        <h2>Три шага до фокуса</h2>
+        <ol class="steps">
+          <li><span>1</span><div><h3>Назовите задачу</h3><p>Одну. Ту, что важнее всего прямо сейчас.</p></div></li>
+          <li><span>2</span><div><h3>Выберите длительность</h3><p>25, 50 или 90 минут — или свой интервал.</p></div></li>
+          <li><span>3</span><div><h3>Работайте</h3><p>Остальное приложение берёт на себя.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="pricing" id="pricing">
+      <div class="wrap">
+        <h2>Просто и честно</h2>
+        <div class="plans">
+          <div class="plan">
+            <h3>Базовый</h3>
+            <p class="plan__price">0 ₽</p>
+            <ul>
+              <li>Таймер и режим тишины</li>
+              <li>3 фоновых звука</li>
+              <li>Статистика за неделю</li>
+            </ul>
+            <a class="btn btn--ghost" href="#signup">Начать</a>
+          </div>
+          <div class="plan plan--accent">
+            <h3>Полный</h3>
+            <p class="plan__price">290 ₽<small>/мес</small></p>
+            <ul>
+              <li>Всё из базового</li>
+              <li>12 фоновых звуков</li>
+              <li>Синхронизация устройств</li>
+              <li>Статистика за всё время</li>
+            </ul>
+            <a class="btn" href="#signup">Попробовать 14 дней</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="signup" id="signup">
+      <div class="wrap signup__inner">
+        <h2>Ваш первый тихий час — сегодня</h2>
+        <p>Оставьте почту, и мы пришлём ссылку на приложение.</p>
+        <form class="signup__form" id="signup-form">
+          <label class="sr-only" for="email">Электронная почта</label>
+          <input id="email" type="email" placeholder="you@example.com" required>
+          <button class="btn" type="submit">Получить ссылку</button>
+        </form>
+        <p class="signup__note" id="signup-note" role="status"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">© 2026 Тихий час. Сделано без спешки.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
